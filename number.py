@@ -17,6 +17,9 @@ class button:
         btn = tk.Button(root, text=self.text, padx=self.padx, pady=self.pady, width=self.width, height= self.height)
         btn.grid(row=self.row, column=self.column)
 
+#입력창 만들기
+entry = tk.Entry(root)
+entry.grid(row=0, column=0, columnspan=3)
 
 botton_type =[
     "1", "2", "3",
@@ -25,6 +28,7 @@ botton_type =[
     "_", "0", "-"
 ]
 
+#버튼 생성하기
 for i in range(len(botton_type)):
     
     row_ = i//3 + 1
